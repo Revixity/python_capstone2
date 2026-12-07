@@ -1,0 +1,10 @@
+Budget review for 2026-11 | 28 transactions
+Income Rs 15,500 | Expenses Rs 10,809 | Net Rs 4,691
+Combined monthly limit: Rs 13,000
+Median expense: Rs 354.50
+Food: Rs 618 left.
+Travel: Rs 908 left.
+Bills: Rs 630 left.
+Shopping: Rs 735 left.
+Leisure: Rs 700 over budget. Pause further spending here.
+Invalid or duplicate CSV rows skipped across all months: 0

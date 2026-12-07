@@ -1,0 +1,11 @@
+{
+  "Essentials": {
+    "Food": 4000,
+    "Travel": 2000,
+    "Bills": 3000
+  },
+  "Flexible": {
+    "Shopping": 2500,
+    "Leisure": 1500
+  }
+}

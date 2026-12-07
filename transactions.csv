@@ -1,0 +1,86 @@
+id,date,type,category,rupees,note
+sample-9-1,2026-09-01,Income,Salary,14000,Sample salary
+sample-9-2,2026-09-03,Expense,Bills,820,Utilities
+sample-9-3,2026-09-03,Expense,Food,380,Groceries
+sample-9-4,2026-09-03,Expense,Travel,193,Commute
+sample-9-5,2026-09-07,Expense,Bills,656,Utilities
+sample-9-6,2026-09-07,Expense,Food,558,Groceries
+sample-9-7,2026-09-07,Expense,Travel,121,Commute
+sample-9-8,2026-09-08,Expense,Food,397,Groceries
+sample-9-9,2026-09-08,Expense,Travel,183,Commute
+sample-9-10,2026-09-11,Expense,Food,474,Groceries
+sample-9-11,2026-09-12,Expense,Travel,129,Commute
+sample-9-12,2026-09-13,Expense,Leisure,567,Weekend activity
+sample-9-13,2026-09-13,Expense,Leisure,831,Weekend activity
+sample-9-14,2026-09-13,Expense,Shopping,750,Household items
+sample-9-15,2026-09-14,Expense,Leisure,489,Weekend activity
+sample-9-16,2026-09-14,Expense,Travel,133,Commute
+sample-9-17,2026-09-15,Expense,Bills,755,Utilities
+sample-9-18,2026-09-15,Expense,Food,274,Groceries
+sample-9-19,2026-09-15,Income,Allowance,1500,Sample allowance
+sample-9-20,2026-09-16,Expense,Food,358,Groceries
+sample-9-21,2026-09-16,Expense,Travel,163,Commute
+sample-9-22,2026-09-18,Expense,Food,433,Groceries
+sample-9-23,2026-09-19,Expense,Food,349,Groceries
+sample-9-24,2026-09-21,Expense,Shopping,669,Household items
+sample-9-25,2026-09-22,Expense,Food,507,Groceries
+sample-9-26,2026-09-22,Expense,Shopping,486,Household items
+sample-9-27,2026-09-22,Expense,Shopping,518,Household items
+sample-9-28,2026-09-25,Expense,Travel,217,Commute
+sample-10-1,2026-10-01,Expense,Bills,1088,Utilities
+sample-10-2,2026-10-01,Expense,Food,384,Groceries
+sample-10-3,2026-10-01,Expense,Food,487,Groceries
+sample-10-4,2026-10-01,Income,Salary,14000,Sample salary
+sample-10-5,2026-10-02,Expense,Food,471,Groceries
+sample-10-6,2026-10-02,Expense,Shopping,644,Household items
+sample-10-7,2026-10-03,Expense,Shopping,383,Household items
+sample-10-8,2026-10-03,Expense,Travel,118,Commute
+sample-10-9,2026-10-04,Expense,Food,426,Groceries
+sample-10-10,2026-10-06,Expense,Travel,151,Commute
+sample-10-11,2026-10-07,Expense,Food,523,Groceries
+sample-10-12,2026-10-10,Expense,Travel,126,Commute
+sample-10-13,2026-10-12,Expense,Food,434,Groceries
+sample-10-14,2026-10-12,Expense,Shopping,623,Household items
+sample-10-15,2026-10-13,Expense,Travel,172,Commute
+sample-10-16,2026-10-15,Income,Allowance,1500,Sample allowance
+sample-10-17,2026-10-16,Expense,Travel,122,Commute
+sample-10-18,2026-10-16,Expense,Travel,210,Commute
+sample-10-19,2026-10-19,Expense,Food,328,Groceries
+sample-10-20,2026-10-20,Expense,Leisure,846,Weekend activity
+sample-10-21,2026-10-21,Expense,Travel,225,Commute
+sample-10-22,2026-10-22,Expense,Bills,1046,Utilities
+sample-10-23,2026-10-22,Expense,Food,464,Groceries
+sample-10-24,2026-10-22,Expense,Leisure,811,Weekend activity
+sample-10-25,2026-10-23,Expense,Bills,871,Utilities
+sample-10-26,2026-10-23,Expense,Shopping,576,Household items
+sample-10-27,2026-10-26,Expense,Food,261,Groceries
+sample-10-28,2026-10-27,Expense,Leisure,510,Weekend activity
+sample-11-1,2026-11-01,Expense,Shopping,357,Household items
+sample-11-2,2026-11-01,Income,Salary,14000,Sample salary
+sample-11-3,2026-11-02,Expense,Travel,220,Commute
+sample-11-4,2026-11-03,Expense,Food,326,Groceries
+sample-11-5,2026-11-03,Expense,Travel,151,Commute
+sample-11-6,2026-11-04,Expense,Shopping,493,Household items
+sample-11-7,2026-11-05,Expense,Travel,144,Commute
+sample-11-8,2026-11-07,Expense,Travel,151,Commute
+sample-11-9,2026-11-10,Expense,Food,422,Groceries
+sample-11-10,2026-11-11,Expense,Shopping,475,Household items
+sample-11-11,2026-11-13,Expense,Food,284,Groceries
+sample-11-12,2026-11-14,Expense,Bills,657,Utilities
+sample-11-13,2026-11-15,Expense,Bills,704,Utilities
+sample-11-14,2026-11-15,Expense,Food,321,Groceries
+sample-11-15,2026-11-15,Expense,Leisure,785,Weekend activity
+sample-11-16,2026-11-15,Expense,Travel,94,Commute
+sample-11-17,2026-11-15,Income,Allowance,1500,Sample allowance
+sample-11-18,2026-11-17,Expense,Bills,1009,Utilities
+sample-11-19,2026-11-18,Expense,Travel,169,Commute
+sample-11-20,2026-11-20,Expense,Food,485,Groceries
+sample-11-21,2026-11-21,Expense,Leisure,652,Weekend activity
+sample-11-22,2026-11-21,Expense,Shopping,440,Household items
+sample-11-23,2026-11-22,Expense,Food,341,Groceries
+sample-11-24,2026-11-22,Expense,Travel,163,Commute
+sample-11-25,2026-11-24,Expense,Food,530,Groceries
+sample-11-26,2026-11-26,Expense,Food,321,Groceries
+sample-11-27,2026-11-26,Expense,Food,352,Groceries
+sample-11-28,2026-11-28,Expense,Leisure,763,Weekend activity
+7c6143d5d6bd4f60a89a2ec4c55b1e8e,2026-12-04,Expense,Food,350,
